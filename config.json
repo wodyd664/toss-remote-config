@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "paused": false,
   "mode": "hybrid",
   "interval_sec": 30,
@@ -9,11 +9,17 @@
   "max_scan_symbols": 15,
   "take_profit_pct": 3.0,
   "stop_loss_pct": -1.5,
+  "enable_macd_zero": true,
+  "macd_fast": 12,
+  "macd_slow": 26,
+  "macd_signal": 9,
+  "macd_zero_line_only": true,
+  "macd_stop_loss_pct": -10.0,
   "max_order_krw": 1000000,
   "max_daily_orders": 5,
   "daily_loss_limit_pct": -3.0,
   "min_score": 80,
   "min_votes": 6,
   "ignore_market_hours": true,
-  "note": "244선 필터 ON + 추천 TOP 3(삼성E&A·셀트리온·삼성에스디에스) + 자동발굴 15종"
+  "note": "v5: 앤드류 MACD(12,26,9) 0선 매매법 추가 — 0선 위 골든크로스 매수·데드크로스 매도·0선 아래 골든크로스 무시·-10% 손절 (기존 244선 필터 ON + TOP3 + 자동발굴 15 유지)"
 }
