@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "paused": false,
+  "mode": "swing",
+  "interval_sec": 30,
+  "symbols": ["054920", "150900", "005930", "000660", "035420"],
+  "take_profit_pct": 3.0,
+  "stop_loss_pct": -1.5,
+  "max_order_krw": 1000000,
+  "max_daily_orders": 5,
+  "daily_loss_limit_pct": -3.0,
+  "min_score": 80,
+  "min_votes": 6,
+  "ignore_market_hours": true,
+  "note": "초기 설정 (08~20시 풀가동, 스윙 모드, 폰 지시로 원격 변경 가능)"
+}
