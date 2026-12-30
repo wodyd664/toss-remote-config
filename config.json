@@ -1,9 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "paused": false,
   "mode": "swing",
   "interval_sec": 30,
-  "symbols": ["054920", "150900", "005930", "000660", "035420"],
+  "symbols": ["054920", "150900", "005930", "000660", "035420", "105560", "055550"],
   "take_profit_pct": 3.0,
   "stop_loss_pct": -1.5,
   "max_order_krw": 1000000,
@@ -12,5 +12,5 @@
   "min_score": 80,
   "min_votes": 6,
   "ignore_market_hours": true,
-  "note": "초기 설정 (08~20시 풀가동, 스윙 모드, 폰 지시로 원격 변경 가능)"
+  "note": "기존 5종 + 밴드스캐너 TOP 3(KB금융·신한지주 추가, 총 7종)"
 }
