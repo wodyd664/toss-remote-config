@@ -1,7 +1,10 @@
 {
-  "version": 2,
+  "version": 3,
   "paused": false,
-  "mode": "swing",
+  "mode": "hybrid",
+  "require_above_244": false,
+  "auto_discover": true,
+  "max_scan_symbols": 15,
   "interval_sec": 30,
   "symbols": ["054920", "150900", "005930", "000660", "035420", "105560", "055550"],
   "take_profit_pct": 3.0,
@@ -12,5 +15,5 @@
   "min_score": 80,
   "min_votes": 6,
   "ignore_market_hours": true,
-  "note": "기존 5종 + 밴드스캐너 TOP 3(KB금융·신한지주 추가, 총 7종)"
+  "note": "v3 올인원: 하이브리드(스윙+밴드매매) · 244선 필터 off(원하면 true) · 전 종목 자동발굴 최대 15종 · 폰 원격제어"
 }
