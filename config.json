@@ -1,12 +1,12 @@
 {
-  "version": 3,
+  "version": 4,
   "paused": false,
   "mode": "hybrid",
-  "require_above_244": false,
+  "interval_sec": 30,
+  "symbols": ["028050", "068270", "018260"],
+  "require_above_244": true,
   "auto_discover": true,
   "max_scan_symbols": 15,
-  "interval_sec": 30,
-  "symbols": ["054920", "150900", "005930", "000660", "035420", "105560", "055550"],
   "take_profit_pct": 3.0,
   "stop_loss_pct": -1.5,
   "max_order_krw": 1000000,
@@ -15,5 +15,5 @@
   "min_score": 80,
   "min_votes": 6,
   "ignore_market_hours": true,
-  "note": "v3 올인원: 하이브리드(스윙+밴드매매) · 244선 필터 off(원하면 true) · 전 종목 자동발굴 최대 15종 · 폰 원격제어"
+  "note": "244선 필터 ON + 추천 TOP 3(삼성E&A·셀트리온·삼성에스디에스) + 자동발굴 15종"
 }
